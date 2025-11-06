@@ -1,0 +1,2 @@
+payment_id,booking_id,user_id,amount,mode,status,timestamp
+P1762320454244,B1762320453732,U1762320009613,1600.0,CARD,SUCCESS,2025-11-05T05:27:34.245006+00:00

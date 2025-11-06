@@ -1,0 +1,46 @@
+[2025-11-03T18:37:21.142658+00:00] client: Registered new client
+[2025-11-03T18:41:54.396973+00:00] client: Failed login attempt (1x)
+[2025-11-03T18:42:19.022523+00:00] client: Failed login attempt (2x)
+[2025-11-03T18:42:27.352900+00:00] client: Registered new client
+[2025-11-03T18:42:34.732583+00:00] client: Failed login attempt (3x)
+[2025-11-03T18:44:05.660026+00:00] abc: Registered new client
+[2025-11-03T18:44:15.270859+00:00] abc: Login successful
+[2025-11-03T18:45:31.655108+00:00] admin: Login successful
+[2025-11-03T19:59:14.607255+00:00] admin: Login successful
+[2025-11-03T19:59:35.911925+00:00] admin: Login successful
+[2025-11-03T20:00:48.932676+00:00] abc: Login successful
+[2025-11-04T17:01:37.333435+00:00] admin: Login successful
+[2025-11-04T17:14:11.617163+00:00] abc: Login successful
+[2025-11-04T18:48:41.456192+00:00] abc: Login successful
+[2025-11-04T18:49:05.310091+00:00] abc: NOTIFY: Booking 1 confirmed! Thank you for using TMS.
+[2025-11-04T18:49:41.204931+00:00] admin: Failed login attempt (1x)
+[2025-11-04T18:49:52.908047+00:00] admin: Login successful
+[2025-11-04T18:50:47.796592+00:00] admin: Login successful
+[2025-11-04T18:51:03.633740+00:00] admin: Login successful
+[2025-11-05T05:02:44.917400+00:00] admin: Login successful
+[2025-11-05T05:03:05.758306+00:00] ADMIN: Added vehicle 1234
+[2025-11-05T05:05:48.548856+00:00] ADMIN: Added route PKR → KTM
+[2025-11-05T05:11:47.024057+00:00] ADMIN: Added driver RAM (License: 2532)
+[2025-11-05T05:12:58.967105+00:00] ADMIN: Assigned driver D1762319507021 → vehicle V1761649942896
+[2025-11-05T05:15:00.606036+00:00] abc: Login successful
+[2025-11-05T05:15:15.646843+00:00] abc: NOTIFY: Booking 2 confirmed! Thank you for using TMS.
+[2025-11-05T05:19:40.690552+00:00] client: Registered new client
+[2025-11-05T05:20:09.614451+00:00] client_1: Registered new client
+[2025-11-05T05:20:25.386998+00:00] client_1: Failed login attempt (1x)
+[2025-11-05T05:20:38.430957+00:00] client_1: Login successful
+[2025-11-05T05:26:58.664845+00:00] client_1: Login successful
+[2025-11-05T05:27:34.246821+00:00] U1762320009613: Payment P1762320454244: SUCCESS | CARD | ₹1600.00
+[2025-11-05T05:27:34.247201+00:00] U1762320009613: Booked seat 1 on route R1762319148544
+[2025-11-05T05:27:34.248669+00:00] client_1: NOTIFY: Booking R1762319148544 confirmed! Thank you for using TMS.
+[2025-11-05T05:28:23.073810+00:00] admin: Login successful
+[2025-11-05T09:17:02.682154+00:00] admin: Login successful
+[2025-11-05T10:32:07.451832+00:00] admin: Login successful
+[2025-11-05T10:32:47.115603+00:00] ADMIN: Added vehicle b799g
+[2025-11-06T15:25:42.314347+00:00] & C:/Users/arpit/AppData/Local/Programs/Python/Python313/python.exe "c:/PYTHON PROJECT VIT/TMS_CLI/TRANSPORTATION_MANAGEMENT_SYSTEM_V2_DETAILED.py": Registered new admin
+[2025-11-06T15:49:26.358779+00:00] admin: Login successful
+[2025-11-06T15:49:47.733968+00:00] abc: Login successful
+[2025-11-06T16:39:47.421048+00:00] admin: Login successful
+[2025-11-06T16:40:01.553866+00:00] ADMIN: Unlocked user client
+[2025-11-06T16:42:08.974490+00:00] admin: Login successful
+[2025-11-06T16:42:22.604658+00:00] admin: Login successful
+[2025-11-06T16:43:02.214956+00:00] admin: Login successful

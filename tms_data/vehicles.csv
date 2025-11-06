@@ -1,0 +1,4 @@
+vehicle_id,number,type,capacity,seats_json,created_at,booked_count,assigned_driver_id
+V1761649942896,6432,bus,50,"[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]",2025-10-28T11:12:22.896168+00:00,1,D1762319507021
+V1762318985748,1234,car,5,,2025-11-05T05:03:05.748404+00:00,0,
+V1762338767106,b799g,car,6,,2025-11-05T10:32:47.106962+00:00,0,

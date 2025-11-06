@@ -1,0 +1,2 @@
+booking_id,user_id,route_id,vehicle_id,seat_no,passenger_name,created_at,status
+B1762320453732,U1762320009613,R1762319148544,V1761649942896,1,ABC,2025-11-05T05:27:33.732345+00:00,CONFIRMED
